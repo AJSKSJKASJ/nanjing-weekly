@@ -1,0 +1,49 @@
+name: 南京周报
+
+on:
+  schedule:
+    # 每周一 07:30 北京时间（UTC 是周日 23:30）
+    - cron: "30 23 * * 0"
+  workflow_dispatch: {}   # 允许在网页上手动点一次
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: 取出仓库
+        uses: actions/checkout@v4
+
+      - name: 装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取 + 生成周报页面
+        env:
+          TZ: Asia/Shanghai
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: deepseek-chat
+        run: python build_weekly.py --days 7
+
+      - name: 把页面发布到 gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./docs
+          publish_branch: gh-pages
+          force_orphan: true
+
+      - name: 推送到微信
+        env:
+          NJ_PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          NJ_PAGE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python push_weekly.py --no-build
