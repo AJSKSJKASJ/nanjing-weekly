@@ -3,7 +3,7 @@ name: 南京周报
 on:
   schedule:
     # 每周一 07:30 北京时间（UTC 是周日 23:30）
-    - cron: "30 23 * * 0"
+    - cron: "00 18 * * 4"
   workflow_dispatch: {}   # 允许在网页上手动点一次
 
 permissions:
