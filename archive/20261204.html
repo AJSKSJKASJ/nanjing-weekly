@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>南京周报 · 11/28–12/04</title>
+<style>
+:root{--ink:#22343c;--sub:#6f848d;--line:#d8e5e7;--paper:#f6f9fa;--card:#fdfefe;
+--accent:#3f7188;--gold:#6f9c82;--wash:#e7f1ee}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif;
+line-height:1.78;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px 90px}
+a{color:inherit}
+.mast{padding:38px 0 16px;text-align:center;border-bottom:1px solid var(--line);
+position:relative}
+.mast::after{content:"";position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);
+width:120px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.mast .en{font-family:Georgia,serif;font-size:10.5px;letter-spacing:.42em;color:var(--sub);
+text-transform:uppercase}
+.mast h1{font-size:clamp(34px,9vw,44px);letter-spacing:.16em;margin:8px 0 8px;font-weight:800;
+text-indent:.16em}
+.mast .meta{font-size:12.5px;color:var(--sub);letter-spacing:.08em}
+.mast .meta b{color:var(--accent);font-weight:600}
+.stats{display:flex;border-bottom:1px solid var(--line)}
+.stats div{flex:1;text-align:center;padding:15px 2px 13px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:22px;font-family:Georgia,serif;color:var(--accent);line-height:1.2}
+.stats span{font-size:10.5px;color:var(--sub);letter-spacing:.12em}
+.sec{margin:46px 0 0}
+.sec .kicker{font-size:11px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;
+font-family:Georgia,serif}
+.sec h2{margin:2px 0 0;font-size:22px;letter-spacing:.08em;font-weight:800;display:flex;
+align-items:baseline;gap:10px}
+.sec h2 small{font-size:11.5px;color:var(--sub);letter-spacing:.06em;font-weight:400}
+.rule{height:1px;background:var(--line);margin:10px 0 24px;position:relative}
+.rule::after{content:"";position:absolute;left:0;top:-2px;width:42px;height:3px;
+background:linear-gradient(90deg,var(--accent),var(--gold))}
+.lead{font-size:15.5px;line-height:1.85;text-align:justify;margin:0 0 22px;color:#2b3b43}
+.lead em{font-style:normal;background:linear-gradient(transparent 60%,var(--wash) 60%);padding:0 2px}
+.top{display:flex;gap:16px;padding:20px 0 18px;border-top:1px solid var(--line)}
+.top:first-of-type{border-top:2px solid var(--ink)}
+.top .no{font-family:Georgia,serif;font-size:30px;line-height:.9;color:var(--gold);
+min-width:36px;padding-top:4px;font-weight:700}
+.top h3{margin:0 0 7px;font-size:18.5px;line-height:1.45;letter-spacing:.01em}
+.top h3 a{text-decoration:none}
+.top h3 a:hover{color:var(--accent)}
+.top p{margin:0;font-size:14px;color:#3c4b53;line-height:1.72;text-align:justify}
+.chips{margin-top:9px;font-size:11px;color:var(--sub)}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:2px;padding:1px 8px;
+margin-right:6px;background:var(--card);letter-spacing:.04em}
+.d-高{border-color:var(--accent);color:var(--accent);font-weight:600}
+.d-中{border-color:var(--gold);color:#4f7a64}
+.d-低{color:#8a979d}
+.cat{margin-top:36px;background:var(--card);border:1px solid var(--line);padding:20px 22px 8px}
+.cat h3{font-size:15.5px;margin:0 0 4px;letter-spacing:.08em;display:flex;
+justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);
+padding-bottom:11px}
+.cat h3 span.n{font-family:Georgia,serif;font-size:12px;color:var(--sub);letter-spacing:0}
+.item{padding:13px 0;border-bottom:1px dotted var(--line)}
+.item:last-child{border-bottom:0}
+.item .t{font-size:15px;line-height:1.55;font-weight:600}
+.item .t a{text-decoration:none}
+.item .t a:hover{color:var(--accent)}
+.item .s{font-size:13px;color:#46555d;margin-top:4px;line-height:1.65}
+.item .m{margin-top:6px;font-size:11px;color:var(--sub)}
+.watch{display:grid;grid-template-columns:64px 1fr;gap:14px;background:var(--card);
+border:1px solid var(--line);border-left:4px solid var(--accent);padding:15px 18px;margin:0 0 12px}
+.watch .d8{font-family:Georgia,serif;color:var(--accent);font-size:15px;line-height:1.25;
+text-align:center;letter-spacing:.02em}
+.watch .d8 small{display:block;font-size:10px;color:var(--sub);font-family:inherit;
+letter-spacing:.1em}
+.watch .wt{font-size:15px;font-weight:600;margin-bottom:4px}
+.watch .wd{font-size:12.8px;color:#46555d;line-height:1.65}
+.ignore{background:#eaf2ef;border-left:3px solid var(--gold);padding:16px 20px;font-size:12.8px;
+color:#41525a;line-height:1.8}
+.ignore b{color:var(--ink)}
+.foot{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;font-size:11.5px;
+color:var(--sub);line-height:1.95;text-align:center;letter-spacing:.04em}
+details{margin-top:16px;text-align:left;font-size:11px;color:#8a979d;line-height:1.85}
+summary{cursor:pointer;letter-spacing:.1em;color:var(--sub)}
+@media (max-width:520px){
+ .wrap{padding:0 18px 70px}
+ .top{gap:11px}.top .no{font-size:25px;min-width:29px}
+ .watch{grid-template-columns:52px 1fr;gap:10px;padding:13px 14px}
+ .cat{padding:16px 15px 6px}
+}
+@media print{body{background:#fff;font-size:10.5pt}.wrap{max-width:none;padding:0}
+.top,.item,.watch,.cat{break-inside:avoid}details{display:none}}
+</style></head><body>
+<div class="wrap">
+  <div class="mast">
+    <div class="en">Nanjing Weekly</div>
+    <h1>南京周报</h1>
+    <div class="meta">2026.11.28 — 2026.12.04 ｜ 第 <b>20261204</b> 期 ｜
+    只留影响日常生活的那几条</div>
+  </div>
+
+  <div class="stats">
+    <div><b>64</b><span>抓取条目</span></div>
+    <div><b>83</b><span>拆出事实</span></div>
+    <div><b>80</b><span>去重后</span></div>
+    <div><b>24</b><span>写入周报</span></div>
+  </div>
+
+  <div class="sec"><div class="kicker">Lead</div><h2>本周要闻 <small>真正要留意的 5 件</small></h2></div>
+  <div class="rule"></div>
+  <p class="lead">这周最要紧的是<strong>红山动物园3.5万张免费票4日起报名</strong>、<strong>篮球联赛南京主场5日起预约购票</strong>，以及<strong>大雾黄色预警</strong>和疾控流感提示。其余多是会议、签约、榜单和产业动态，扫一眼即可。</p>
+  
+  <div class="top">
+    <div class="no">01</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34617215" target="_blank" rel="noopener">拆掉门牌墙！江苏省人民医院门口变了</a></h3>
+      <p>省人民医院门口拆门牌墙优化交通，周边日通行超10万人次，就医出行更顺</p>
+      <div class="chips"><span class="chip d-高">高</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">12/03</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">02</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34623695" target="_blank" rel="noopener">明天开始预约购票</a></h3>
+      <p>篮球联赛南京VS无锡<em>12月11日</em>开打，<em>12月5日</em>8时至7日8时在苏服办预约摇号</p>
+      <div class="chips"><span class="chip d-高">高</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">12/04</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">03</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34577410" target="_blank" rel="noopener">南京下月最高气温23℃？回应来了</a></h3>
+      <p>南京已历三次寒潮仍未入冬，需连续5天均温低于<b>10℃</b>，今年入冬偏晚</p>
+      <div class="chips"><span class="chip d-高">高</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">11/27</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">04</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34615890" target="_blank" rel="noopener">“坏回暖”跟“史上最强厄尔尼诺”有关？</a></h3>
+      <p><em>12月1日</em>南京最高<b>23.4℃</b>破同期极值，周末或超<b>25℃</b>，回暖后紧接降温</p>
+      <div class="chips"><span class="chip d-高">高</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">12/03</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">05</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34594239" target="_blank" rel="noopener">南京又一条隧道开工</a></h3>
+      <p>龙潭新城隧道开工，盾构段1915米，为国内最大直径陆上高速盾构隧道</p>
+      <div class="chips"><span class="chip d-中">中</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">11/30</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="kicker">Index</div><h2>分类清单 <small>24 条，按影响排</small></h2></div>
+  <div class="rule"></div>
+  
+  <div class="cat">
+    <h3>🌡 天气与预警<span class="n">5 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34577410" target="_blank" rel="noopener">南京下月最高气温23℃？回应来了</a></div>
+      <div class="s">南京已历三次寒潮仍未入冬，需连续5天均温低于<b>10℃</b>，今年入冬偏晚</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 11/27</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34615890" target="_blank" rel="noopener">“坏回暖”跟“史上最强厄尔尼诺”有关？</a></div>
+      <div class="s"><em>12月1日</em>南京最高<b>23.4℃</b>破同期极值，周末或超<b>25℃</b>，回暖后紧接降温</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34621600" target="_blank" rel="noopener">江苏疾控风险提示</a></div>
+      <div class="s">江苏疾控提示：12月流感、鼻病毒、水痘高发，注意防范一氧化碳中毒</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/04</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34610661" target="_blank" rel="noopener">今夜起影响南京，请注意防范</a></div>
+      <div class="s">南京发大雾黄色预警，部分区能见度低于500米，上午9点结束；周六或达<b>27℃</b>伴7至8级阵风</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/02</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.nanjing.gov.cn/njxx/202612/t20261204_6055503.html" target="_blank" rel="noopener">钟山国家级风景名胜区总体规划正式获批 实施三级保护…</a></div>
+      <div class="s">钟山风景名胜区总体规划获批，总面积35.06平方公里，划三级保护区</div>
+      <div class="m"><span class="chip d-中">中</span>市政府网
+      · 12/04</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>📋 政策与办事<span class="n">3 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34623695" target="_blank" rel="noopener">明天开始预约购票</a></div>
+      <div class="s">篮球联赛南京VS无锡<em>12月11日</em>开打，<em>12月5日</em>8时至7日8时在苏服办预约摇号</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/04</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34581506" target="_blank" rel="noopener">南京2027年元旦（1月1日）上午、劳动节（5月1日）上午…</a></div>
+      <div class="s">南京公布2027年婚姻登记节假日安排，元旦、劳动节上午可预约办结婚登记</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 11/28</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34593996" target="_blank" rel="noopener">A股重要调整，今起实施</a></div>
+      <div class="s">沪深北交易所今起将融资保证金比例下限由<b>100%</b>降至<b>80%</b>，杠杆上限升至1.25倍</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 11/30</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>🛒 消费与活动<span class="n">3 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34618586" target="_blank" rel="noopener">南京红山森林动物园免费门票，3.5万个名额，明起开放报名</a></div>
+      <div class="s">红山动物园<em>12月14日</em>至20日免费，3.5万张券每天5000张，<em>12月4日</em>起报名摇号</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34580525" target="_blank" rel="noopener">长江路国潮戏剧节周末见</a></div>
+      <div class="s">长江路国潮戏剧节<em>11月28日</em>至29日举行，有定点演出和街头巡游</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 11/28</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34580525" target="_blank" rel="noopener">“乡约栖霞”展销市集来了</a></div>
+      <div class="s">“乡约栖霞”农产品展销市集<em>11月28日</em>至29日开市，推介本地特色农产品</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 11/28</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>🎓 教育校园<span class="n">1 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34621600" target="_blank" rel="noopener">恭喜南京少年获全国大赛季军</a></div>
+      <div class="s">南京盲校高二学生陈诗宇获全国学生“学宪法讲宪法”法治素养大赛高中组第三</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/04</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>🏗 城市发展<span class="n">2 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34617215" target="_blank" rel="noopener">拆掉门牌墙！江苏省人民医院门口变了</a></div>
+      <div class="s">省人民医院门口拆门牌墙优化交通，周边日通行超10万人次，就医出行更顺</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34594239" target="_blank" rel="noopener">南京又一条隧道开工</a></div>
+      <div class="s">龙潭新城隧道开工，盾构段1915米，为国内最大直径陆上高速盾构隧道</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 11/30</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>📌 其他<span class="n">10 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34621600" target="_blank" rel="noopener">六合龙袍新城管道天然气开通</a></div>
+      <div class="s">六合龙袍新城通气，告别LNG罐车供气，全面接入市政管道天然气</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/04</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34621600" target="_blank" rel="noopener">智谷FDE实训营在栖霞开班</a></div>
+      <div class="s">FDE赋能企业智能化转型实训营在栖霞智谷开班，课程含数体治理等</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/04</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34613488" target="_blank" rel="noopener">科倍隆江宁开发区厂区项目投产</a></div>
+      <div class="s">科倍隆江宁开发区厂区项目投产，为江宁先进制造业扩产提能</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34621600" target="_blank" rel="noopener">南京首张量子信息职称证书生成</a></div>
+      <div class="s">南京首张量子信息专业高级职称证书生成，来自今年数字经济工程评审</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/04</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34621600" target="_blank" rel="noopener">2场高规格演艺产业盛会启幕</a></div>
+      <div class="s">两场演艺产业盛会在建邺举办，推进江畔国际演艺街区建设与资源对接</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/04</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34613488" target="_blank" rel="noopener">“十五五”时期，南京画了这些“路”</a></div>
+      <div class="s">南京印发“十五五”综合交通规划，聚焦国际性综合交通枢纽等两个定位</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34613488" target="_blank" rel="noopener">雷达无线电技术与产业代表齐聚南京</a></div>
+      <div class="s">雷达无线电创新大赛颁奖暨产学研对接会在南京国展举办，促技术产业适配</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34613488" target="_blank" rel="noopener">2026，南京幸福河湖建设年度答卷</a></div>
+      <div class="s">南京今年建成30条（个）幸福河湖，含2条省级骨干河道和4条重要河道</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34619111" target="_blank" rel="noopener">新年音乐会来了</a></div>
+      <div class="s">江苏名曲名家新年音乐会请来多位梅花奖得主，民乐戏曲轮番上演</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/03</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34622778" target="_blank" rel="noopener">家人们，艾芳书记上线了</a></div>
+      <div class="s">新街口香铺营社区书记许艾芳登中国好人榜，用短视频宣讲、服务2万居民</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/04</div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="kicker">Watch</div><h2>本周值得留意 <small>下周可能用得上</small></h2></div>
+  <div class="rule"></div>
+  
+  <div class="watch">
+    <div class="d8">12/11<small>留意</small></div>
+    <div>
+      <div class="wt"><a href="https://www.thepaper.cn/newsDetail_forward_34623695" target="_blank" rel="noopener"
+        style="text-decoration:none;color:inherit">明天开始预约购票</a></div>
+      <div class="wd">四、中签结果及候补递补规则，预约结束后，由公证机构摇号确定中签结果，中签和候补中签市民将收到短信提醒。</div>
+    </div>
+  </div>
+  <div class="watch">
+    <div class="d8">12/14<small>期间</small></div>
+    <div>
+      <div class="wt"><a href="https://www.thepaper.cn/newsDetail_forward_34618586" target="_blank" rel="noopener"
+        style="text-decoration:none;color:inherit">南京红山森林动物园免费门票，3.5万个名额，明起开放报名</a></div>
+      <div class="wd">入口，预约入口显示，红山森林动物园连续7天免费开放，明天（<em>12月4日</em>）开始预约抽奖，惠民游园报名规则，一、活动时间：2026年<em>12月14日</em>—20日，二、活动地点：南京市红山森林动物园，三、惠民…</div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="kicker">Skip</div><h2>可以忽略 <small>不用点开</small></h2></div>
+  <div class="rule"></div>
+  <div class="ignore">产业投产、职称证书、规划印发、榜单获奖、会议签约和各类展销演出，与在校学生日常关系不大，可略过。</div>
+
+  <div class="foot">
+    三源合并 · 南京发布·澎湃号 ／ 南京市政府网·南京要闻 ／ 本地宝·南京<br>
+    2026-12-04 17:35 生成 ｜ 去重：标题＋首段二元组相似度 ≥ 0.45<br>
+    <details><summary>合并掉的重复（点开）</summary>第四届中国—哈萨克斯坦地方合作论坛在南京举办 沈跃跃 → 第四届中国—哈萨克斯坦地方合作论坛在南京举办<br>第十三届中国—中亚合作论坛在南京开幕 沈跃跃讲话 茹 → 第十三届中国—中亚合作论坛在南京开幕<br>市领导参加区人大代表换届选举投票 → 市领导参加区人大代表换届选举投票 周红波李忠军吕德明<br></details>
+  </div>
+</div></body></html>
