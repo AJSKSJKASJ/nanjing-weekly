@@ -44,6 +44,7 @@ jobs:
 
       - name: 推送到微信
         env:
+          TZ: Asia/Shanghai
           NJ_PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           NJ_PAGE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python push_weekly.py --no-build
