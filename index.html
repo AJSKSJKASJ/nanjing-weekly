@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>南京周报 · 12/19–12/25</title>
+<style>
+:root{--ink:#22343c;--sub:#6f848d;--line:#d8e5e7;--paper:#f6f9fa;--card:#fdfefe;
+--accent:#3f7188;--gold:#6f9c82;--wash:#e7f1ee}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif;
+line-height:1.78;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px 90px}
+a{color:inherit}
+.mast{padding:38px 0 16px;text-align:center;border-bottom:1px solid var(--line);
+position:relative}
+.mast::after{content:"";position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);
+width:120px;height:2px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.mast .en{font-family:Georgia,serif;font-size:10.5px;letter-spacing:.42em;color:var(--sub);
+text-transform:uppercase}
+.mast h1{font-size:clamp(34px,9vw,44px);letter-spacing:.16em;margin:8px 0 8px;font-weight:800;
+text-indent:.16em}
+.mast .meta{font-size:12.5px;color:var(--sub);letter-spacing:.08em}
+.mast .meta b{color:var(--accent);font-weight:600}
+.stats{display:flex;border-bottom:1px solid var(--line)}
+.stats div{flex:1;text-align:center;padding:15px 2px 13px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:22px;font-family:Georgia,serif;color:var(--accent);line-height:1.2}
+.stats span{font-size:10.5px;color:var(--sub);letter-spacing:.12em}
+.sec{margin:46px 0 0}
+.sec .kicker{font-size:11px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;
+font-family:Georgia,serif}
+.sec h2{margin:2px 0 0;font-size:22px;letter-spacing:.08em;font-weight:800;display:flex;
+align-items:baseline;gap:10px}
+.sec h2 small{font-size:11.5px;color:var(--sub);letter-spacing:.06em;font-weight:400}
+.rule{height:1px;background:var(--line);margin:10px 0 24px;position:relative}
+.rule::after{content:"";position:absolute;left:0;top:-2px;width:42px;height:3px;
+background:linear-gradient(90deg,var(--accent),var(--gold))}
+.lead{font-size:15.5px;line-height:1.85;text-align:justify;margin:0 0 22px;color:#2b3b43}
+.lead em{font-style:normal;background:linear-gradient(transparent 60%,var(--wash) 60%);padding:0 2px}
+.top{display:flex;gap:16px;padding:20px 0 18px;border-top:1px solid var(--line)}
+.top:first-of-type{border-top:2px solid var(--ink)}
+.top .no{font-family:Georgia,serif;font-size:30px;line-height:.9;color:var(--gold);
+min-width:36px;padding-top:4px;font-weight:700}
+.top h3{margin:0 0 7px;font-size:18.5px;line-height:1.45;letter-spacing:.01em}
+.top h3 a{text-decoration:none}
+.top h3 a:hover{color:var(--accent)}
+.top p{margin:0;font-size:14px;color:#3c4b53;line-height:1.72;text-align:justify}
+.chips{margin-top:9px;font-size:11px;color:var(--sub)}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:2px;padding:1px 8px;
+margin-right:6px;background:var(--card);letter-spacing:.04em}
+.d-高{border-color:var(--accent);color:var(--accent);font-weight:600}
+.d-中{border-color:var(--gold);color:#4f7a64}
+.d-低{color:#8a979d}
+.cat{margin-top:36px;background:var(--card);border:1px solid var(--line);padding:20px 22px 8px}
+.cat h3{font-size:15.5px;margin:0 0 4px;letter-spacing:.08em;display:flex;
+justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);
+padding-bottom:11px}
+.cat h3 span.n{font-family:Georgia,serif;font-size:12px;color:var(--sub);letter-spacing:0}
+.item{padding:13px 0;border-bottom:1px dotted var(--line)}
+.item:last-child{border-bottom:0}
+.item .t{font-size:15px;line-height:1.55;font-weight:600}
+.item .t a{text-decoration:none}
+.item .t a:hover{color:var(--accent)}
+.item .s{font-size:13px;color:#46555d;margin-top:4px;line-height:1.65}
+.item .m{margin-top:6px;font-size:11px;color:var(--sub)}
+.watch{display:grid;grid-template-columns:64px 1fr;gap:14px;background:var(--card);
+border:1px solid var(--line);border-left:4px solid var(--accent);padding:15px 18px;margin:0 0 12px}
+.watch .d8{font-family:Georgia,serif;color:var(--accent);font-size:15px;line-height:1.25;
+text-align:center;letter-spacing:.02em}
+.watch .d8 small{display:block;font-size:10px;color:var(--sub);font-family:inherit;
+letter-spacing:.1em}
+.watch .wt{font-size:15px;font-weight:600;margin-bottom:4px}
+.watch .wd{font-size:12.8px;color:#46555d;line-height:1.65}
+.ignore{background:#eaf2ef;border-left:3px solid var(--gold);padding:16px 20px;font-size:12.8px;
+color:#41525a;line-height:1.8}
+.ignore b{color:var(--ink)}
+.foot{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;font-size:11.5px;
+color:var(--sub);line-height:1.95;text-align:center;letter-spacing:.04em}
+details{margin-top:16px;text-align:left;font-size:11px;color:#8a979d;line-height:1.85}
+summary{cursor:pointer;letter-spacing:.1em;color:var(--sub)}
+@media (max-width:520px){
+ .wrap{padding:0 18px 70px}
+ .top{gap:11px}.top .no{font-size:25px;min-width:29px}
+ .watch{grid-template-columns:52px 1fr;gap:10px;padding:13px 14px}
+ .cat{padding:16px 15px 6px}
+}
+@media print{body{background:#fff;font-size:10.5pt}.wrap{max-width:none;padding:0}
+.top,.item,.watch,.cat{break-inside:avoid}details{display:none}}
+</style></head><body>
+<div class="wrap">
+  <div class="mast">
+    <div class="en">Nanjing Weekly</div>
+    <h1>南京周报</h1>
+    <div class="meta">2026.12.19 — 2026.12.25 ｜ 第 <b>20261225</b> 期 ｜
+    只留影响日常生活的那几条</div>
+  </div>
+
+  <div class="stats">
+    <div><b>73</b><span>抓取条目</span></div>
+    <div><b>88</b><span>拆出事实</span></div>
+    <div><b>85</b><span>去重后</span></div>
+    <div><b>24</b><span>写入周报</span></div>
+  </div>
+
+  <div class="sec"><div class="kicker">Lead</div><h2>本周要闻 <small>真正要留意的 5 件</small></h2></div>
+  <div class="rule"></div>
+  <p class="lead">这周先看<strong>寒潮暴雪</strong>：24—26日降温8—<b>9℃</b>，26、27日早晨-4到-<b>5℃</b>有冰冻，出门防滑防冻；<strong>2027南京半马</strong><em>12月21日</em>10时开报名；<strong>公积金</strong><em>12月30日</em>18时起停办业务。其余多是跨年活动、商圈规划、会议签约和榜单。</p>
+  
+  <div class="top">
+    <div class="no">01</div>
+    <div>
+      <h3><a href="https://www.nanjing.gov.cn/njxx/202612/t20261223_6073324.html" target="_blank" rel="noopener">场站蝶变：公交“自留地”长出城市新空间 南京26处公交场站分…</a></h3>
+      <p>南京摸排200多处公交场站，选26处开发，沙洲停保场2028年投用</p>
+      <div class="chips"><span class="chip d-中">中</span>
+      <span class="chip">市政府网</span>
+      <span class="chip">12/23</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">02</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34776671" target="_blank" rel="noopener">南京气象发布寒潮蓝色预警信号，-5℃+8级大风+较严重冰冻…</a></h3>
+      <p>寒潮蓝色预警：24—26日降温8—<b>9℃</b>，26、27日晨-4到-<b>5℃</b>有冰冻</p>
+      <div class="chips"><span class="chip d-高">高</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">12/24</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">03</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34732658" target="_blank" rel="noopener">暴雪警报！南京气象发布道路结冰黄色预警信号…</a></h3>
+      <p>道路结冰黄色预警，立交、高架、过江桥风险高；南部大雪到暴雪</p>
+      <div class="chips"><span class="chip d-高">高</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">12/18</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">04</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34768823" target="_blank" rel="noopener">南京河西跨年狂欢来了！无人机灯光秀、乐队演唱、美食市集……</a></h3>
+      <p><em>12月31日</em>晚元通商圈跨年：无人机灯光秀、4小时演出、美食市集</p>
+      <div class="chips"><span class="chip d-中">中</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">12/23</span>
+      </div>
+    </div>
+  </div>
+  <div class="top">
+    <div class="no">05</div>
+    <div>
+      <h3><a href="https://www.thepaper.cn/newsDetail_forward_34773722" target="_blank" rel="noopener">开馆通告</a></h3>
+      <p>纪念馆元旦1月1—3日延时开放至18:00，17:00停止入馆</p>
+      <div class="chips"><span class="chip d-中">中</span>
+      <span class="chip">南京发布</span>
+      <span class="chip">12/24</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="kicker">Index</div><h2>分类清单 <small>24 条，按影响排</small></h2></div>
+  <div class="rule"></div>
+  
+  <div class="cat">
+    <h3>🌡 天气与预警<span class="n">11 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34776671" target="_blank" rel="noopener">南京气象发布寒潮蓝色预警信号，-5℃+8级大风+较严重冰冻…</a></div>
+      <div class="s">寒潮蓝色预警：24—26日降温8—<b>9℃</b>，26、27日晨-4到-<b>5℃</b>有冰冻</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/24</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34732658" target="_blank" rel="noopener">暴雪警报！南京气象发布道路结冰黄色预警信号…</a></div>
+      <div class="s">道路结冰黄色预警，立交、高架、过江桥风险高；南部大雪到暴雪</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/18</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34773722" target="_blank" rel="noopener">开馆通告</a></div>
+      <div class="s">纪念馆元旦1月1—3日延时开放至18:00，17:00停止入馆</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/24</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34727898" target="_blank" rel="noopener">此刻南京正在下雪，明天还有大雪到暴雪，请注意防范</a></div>
+      <div class="s">18日主城、江北、江宁、溧水有雨夹雪或小雪，路面湿滑注意防滑</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/18</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34738385" target="_blank" rel="noopener">南京下雪最新预报：中南部地区大雪，高淳南部部分地区暴雪…</a></div>
+      <div class="s">18日中南部大雪，高淳南部暴雪10—15毫米，明晨-3到-<b>2℃</b>有冰冻</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/19</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34730649" target="_blank" rel="noopener">南京气象发布暴雪蓝色预警信号！降雪量可达10毫米…</a></div>
+      <div class="s">暴雪蓝色预警：12小时降雪4毫米以上，江宁、溧水、高淳局部10毫米</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/18</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34742972" target="_blank" rel="noopener">南京雪停时间有消息了</a></div>
+      <div class="s">道路结冰黄色预警继续；今夜雪渐止，21日晨-4到-<b>5℃</b>有严重冰冻</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/19</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34746853" target="_blank" rel="noopener">这是今晨的紫金山</a></div>
+      <div class="s">紫金山雾凇雪景刷屏，但索道维护只能徒步，山区低温大风注意安全</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/20</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34766003" target="_blank" rel="noopener">南京人都收到短信了啵</a></div>
+      <div class="s">南京人收到冬季消防安全提醒短信，取暖设备使用需防火灾</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/23</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.nanjing.gov.cn/njxx/202612/t20261224_6074337.html" target="_blank" rel="noopener">南京文旅集团跨年“菜单”出炉 多彩好戏迎新年，一城灯火不夜天</a></div>
+      <div class="s">大报恩寺<em>12月31日</em>至<em>1月3日</em>办大明祈福年，千灯市集、衣冠秀、跨年沙龙</div>
+      <div class="m"><span class="chip d-中">中</span>市政府网
+      · 12/24</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34757673" target="_blank" rel="noopener">今天南京人餐桌必备</a></div>
+      <div class="s">冬至进入数九寒天，南京有“一九一只鸡”习俗，气温继续下降注意保暖</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/22</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>🚇 交通出行<span class="n">2 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.nanjing.gov.cn/njxx/202612/t20261223_6073324.html" target="_blank" rel="noopener">场站蝶变：公交“自留地”长出城市新空间 南京26处公交场站分…</a></div>
+      <div class="s">南京摸排200多处公交场站，选26处开发，沙洲停保场2028年投用</div>
+      <div class="m"><span class="chip d-中">中</span>市政府网
+      · 12/23</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34747649" target="_blank" rel="noopener">定好闹钟！下周开启报名</a></div>
+      <div class="s">2027南京半马<em>12月21日</em>10时开报名，<em>3月14日</em>生态科技岛开跑</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/20</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>📋 政策与办事<span class="n">4 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34771148" target="_blank" rel="noopener">南京公积金最新通知</a></div>
+      <div class="s">公积金年终结转：<em>12月30日</em>18时起暂停线上线下全部业务办理</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/23</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34759381" target="_blank" rel="noopener">江苏省教育厅发布通知</a></div>
+      <div class="s">省教育厅启动2027年普通高校“专转本”工作，计划与报名安排已发</div>
+      <div class="m"><span class="chip d-高">高</span>南京发布
+      · 12/22</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34753697" target="_blank" rel="noopener">抓紧预约购票，明天8时截止</a></div>
+      <div class="s">省城市篮球联赛半决赛南京77:72客胜南通，七连胜；预约购票明8时截止</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/21</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34774447" target="_blank" rel="noopener">今晚江苏集中夜查</a></div>
+      <div class="s"><em>12月24日</em>晚全省集中夜查消防，重点查疏散通道、逃生门窗和消防车通道</div>
+      <div class="m"><span class="chip d-低">低</span>南京发布
+      · 12/24</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>🛒 消费与活动<span class="n">5 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34768823" target="_blank" rel="noopener">南京河西跨年狂欢来了！无人机灯光秀、乐队演唱、美食市集……</a></div>
+      <div class="s"><em>12月31日</em>晚元通商圈跨年：无人机灯光秀、4小时演出、美食市集</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/23</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34745981" target="_blank" rel="noopener">南京又有两家奥乐齐来了</a></div>
+      <div class="s">奥乐齐白马生活广场店<em>12月31日</em>开业，大田悦生活店2027年<em>1月9日</em>开业</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/20</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34778091" target="_blank" rel="noopener">油价调整通知</a></div>
+      <div class="s"><em>12月24日</em>24时起，国内汽、柴油每吨分别下调<b>275元</b>、<b>270元</b></div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/24</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34776318" target="_blank" rel="noopener">江宁跨年上新了</a></div>
+      <div class="s">江宁跨年推出6G派对、上秦淮灯会等新场景，配“1+6”商贸促销</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/24</div>
+    </div>
+    <div class="item">
+      <div class="t"><a href="https://www.nanjing.gov.cn/njxx/202612/t20261222_6072211.html" target="_blank" rel="noopener">新街口：三年磨一“圈”，精雕“活力中心区” 行动计划发布…</a></div>
+      <div class="s">新街口三年行动计划发布：0.66平方公里，更新12栋楼宇，办150场活动</div>
+      <div class="m"><span class="chip d-低">低</span>市政府网
+      · 12/22</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>🎓 教育校园<span class="n">1 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.nanjing.gov.cn/njxx/202612/t20261223_6073327.html" target="_blank" rel="noopener">“跨年欢乐季”推出168项冬季重点文旅活动 涵盖跨年夜…</a></div>
+      <div class="s">南京冬季文旅推出168项活动，覆盖跨年、元旦、春节、寒假至<em>2月20日</em></div>
+      <div class="m"><span class="chip d-中">中</span>市政府网
+      · 12/23</div>
+    </div>
+  </div>
+  <div class="cat">
+    <h3>📌 其他<span class="n">1 条</span></h3>
+    <div class="item">
+      <div class="t"><a href="https://www.thepaper.cn/newsDetail_forward_34737532" target="_blank" rel="noopener">省AI4S公共算力中心开放模型测试</a></div>
+      <div class="s">省AI4S算力中心向东南大学开放大模型免费测试和专属折扣</div>
+      <div class="m"><span class="chip d-中">中</span>南京发布
+      · 12/19</div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="kicker">Watch</div><h2>本周值得留意 <small>下周可能用得上</small></h2></div>
+  <div class="rule"></div>
+  
+  <div class="watch">
+    <div class="d8">12/31<small>留意</small></div>
+    <div>
+      <div class="wt"><a href="https://www.thepaper.cn/newsDetail_forward_34768823" target="_blank" rel="noopener"
+        style="text-decoration:none;color:inherit">南京河西跨年狂欢来了！无人机灯光秀、乐队演唱、美食市集……</a></div>
+      <div class="wd"><em>12月31日</em>晚，南京建邺元通商圈，跨年狂欢准时上线，无人机灯光秀、乐队演唱，奔波忙碌了一整年，来这里收获美好，4小时Liveshow，把新年唱给你听，现场，来自南大、南师大、南艺、河海大学的乐…</div>
+    </div>
+  </div>
+  <div class="watch">
+    <div class="d8">12/29<small>期间</small></div>
+    <div>
+      <div class="wt"><a href="https://www.thepaper.cn/newsDetail_forward_34771148" target="_blank" rel="noopener"
+        style="text-decoration:none;color:inherit">南京公积金最新通知</a></div>
+      <div class="wd">“南京公积金”发布，《关于年终结转期间暂停办理业务的通知》，各缴存单位、缴存职工：为做好2026年度全市住房公积金年终结转工作，确保结转工作准确、安全、有序，我中心将分阶段暂停住房公积金（住房…</div>
+    </div>
+  </div>
+  <div class="watch">
+    <div class="d8">12/27<small>留意</small></div>
+    <div>
+      <div class="wt"><a href="https://www.thepaper.cn/newsDetail_forward_34753697" target="_blank" rel="noopener"
+        style="text-decoration:none;color:inherit">抓紧预约购票，明天8时截止</a></div>
+      <div class="wd"><em>12月20日</em>，2026年江苏省城市篮球联赛，半决赛首回合，南京队以77:72，客场战胜南通队，南京队迎来七连胜，开局南京队打出7:0的攻势抢占先机。</div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="kicker">Skip</div><h2>可以忽略 <small>不用点开</small></h2></div>
+  <div class="rule"></div>
+  <div class="ignore">产业招商、榜单排名、领导活动、会议签约和纯宣传类条目，与在校学生日常无关，可跳过。</div>
+
+  <div class="foot">
+    三源合并 · 南京发布·澎湃号 ／ 南京市政府网·南京要闻 ／ 本地宝·南京<br>
+    2026-12-25 06:37 生成 ｜ 去重：标题＋首段二元组相似度 ≥ 0.45<br>
+    <details><summary>合并掉的重复（点开）</summary>周红波在江北新区巡林并调研 守护绿水青山 提升治理效 → 周红波在江北新区巡林并调研<br>市政府就政府工作报告和政府工作征求人大代表、政协委员 → 市政府就政府工作报告和政府工作征求人大代表、政协委员<br>市政府就政府工作报告和政府工作征求老同志意见建议 → 市政府就政府工作报告和政府工作征求人大代表、政协委员<br></details>
+  </div>
+</div></body></html>
